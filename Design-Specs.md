@@ -8,11 +8,8 @@ Click the link to explore the design system.
 
 ## Social Media
 
-### Image Covers
-
 <a href="https://xd.adobe.com/spec/30e812e1-a38a-4eac-4180-20ee1ea9a6bb-46d9/">
-<img src="https://user-images.githubusercontent.com/118913/53105692-5a2a9600-3510-11e9-90fc-b41f0f730300.png" />
-</a>
+<img src="https://user-images.githubusercontent.com/118913/53105692-5a2a9600-3510-11e9-90fc-b41f0f730300.png" align="left">Cover Images</a>
 
 ## Screens
 
