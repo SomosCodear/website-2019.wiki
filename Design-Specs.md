@@ -14,5 +14,5 @@ Click the link to explore the design system.
 
 ## Screens
 
-<a href="https://xd.adobe.com/spec/90d8c9e1-5a73-48c1-7aa7-8c7bc48338cc-e6e9/screen/ccbc397e-3e9d-45ce-8669-73206c36975c"><img src="https://user-images.githubusercontent.com/118913/53107982-fbb3e680-3514-11e9-9afc-33f60ae0ef1b.png" align="left"> Landing Page + Call for Speakers </a>
+<a href="https://xd.adobe.com/spec/90d8c9e1-5a73-48c1-7aa7-8c7bc48338cc-e6e9/screen/ccbc397e-3e9d-45ce-8669-73206c36975c"><img width="324" src="https://user-images.githubusercontent.com/118913/53107982-fbb3e680-3514-11e9-9afc-33f60ae0ef1b.png" align="left"> Landing Page + Call for Speakers </a>
 <br clear="left" />
