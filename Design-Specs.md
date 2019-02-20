@@ -3,7 +3,7 @@
 Click the link to explore the design system.
 
 <a href="https://xd.adobe.com/spec/29dd3d87-d1ce-47c4-5769-c82276df6a98-5fec" target="_blank">
-<img src="https://user-images.githubusercontent.com/118913/53066102-1d798300-34ad-11e9-9c11-30259da74d74.png" />
+<img src="https://user-images.githubusercontent.com/118913/53067590-a398c800-34b3-11e9-87aa-9a93a3454032.png" />
 </a>
 
 ## Screens
