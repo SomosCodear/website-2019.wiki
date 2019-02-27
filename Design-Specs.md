@@ -17,7 +17,7 @@ Click the link to explore the design system.
 <a href="https://xd.adobe.com/spec/90d8c9e1-5a73-48c1-7aa7-8c7bc48338cc-e6e9/">
 <img width="324" src="https://user-images.githubusercontent.com/118913/53107982-fbb3e680-3514-11e9-9afc-33f60ae0ef1b.png" align="left"> Landing Page + Call for Speakers </a>
 <br clear="left" />
-
+<br clear="left" />
 <a href="https://xd.adobe.com/spec/f4fda17e-eee3-4d62-4c0e-66e1b7f07aec-82cc/">
 <img width="324" src="https://user-images.githubusercontent.com/118913/53469829-3c908b80-3a3e-11e9-97b1-27821adfdc1f.png" align="left"> Checkout </a>
 <br clear="left" />
