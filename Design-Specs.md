@@ -30,7 +30,7 @@ Click the link to explore the design system.
 <img width="324" src="https://user-images.githubusercontent.com/118913/54258090-c8b2b080-451e-11e9-8f10-135ecf7b5506.png" align="left"> Page - Venue </a>
 <br clear="left" />
 <br clear="left" />
-<a href="https://xd.adobe.com/spec/f4fda17e-eee3-4d62-4c0e-66e1b7f07aec-82cc/">
+<a href="https://xd.adobe.com/spec/93243c78-aab1-4a7d-7c75-a0a33367a3dd-e515/">
 <img width="324" src="https://user-images.githubusercontent.com/118913/53469829-3c908b80-3a3e-11e9-97b1-27821adfdc1f.png" align="left"> Checkout </a>
 <br clear="left" />
 
