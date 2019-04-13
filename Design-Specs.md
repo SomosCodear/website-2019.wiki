@@ -33,6 +33,11 @@ Click the link to explore the design system.
 <a href="https://xd.adobe.com/spec/93243c78-aab1-4a7d-7c75-a0a33367a3dd-e515/">
 <img width="324" src="https://user-images.githubusercontent.com/118913/53469829-3c908b80-3a3e-11e9-97b1-27821adfdc1f.png" align="left"> Checkout </a>
 <br clear="left" />
+<br clear="left" />
+<a href="https://xd.adobe.com/spec/cbecdda5-97aa-4b6d-4661-9693577697a8-bddd/">
+<img width="324" src="https://user-images.githubusercontent.com/118913/56073971-62b98300-5d81-11e9-9db3-46c3378e7a0b.png" align="left"> Sponsors </a>
+<br clear="left" />
+
 
 ## E-mail templates
 
